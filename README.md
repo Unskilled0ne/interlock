@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `interlock` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # interlock
 
 **Check-then-act made atomic — a TOCTOU double-spend proven blocked both ways in CI.**
